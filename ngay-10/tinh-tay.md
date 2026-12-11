@@ -5,8 +5,8 @@
 
 | Nhóm | Số người | Số được duyệt | Tỷ lệ duyệt | Số đủ điều kiện | Số đủ điều kiện được duyệt | TPR |
 |---|---|---|---|---|---|---|
-| Nam | … | … | … | … | … | … |
-| Nữ | … | … | … | … | … | … |
+| Nam | 10 | 5 | 0.50 | 5 | 5 | 1.00 |
+| Nữ | 10 | 5 | 0.50 | 8 | 5 | 0.63 |
 
-- Theo tỷ lệ duyệt ngang nhau, mô hình có công bằng không, vì sao: …
-- Theo cơ hội ngang nhau (TPR), mô hình có công bằng không, vì sao: …
+- Theo tỷ lệ duyệt ngang nhau, mô hình có công bằng không, vì sao: Có, vì cả hai nhóm Nam và Nữ đều có tỷ lệ duyệt bằng nhau là 0.50 (5/10 người mỗi nhóm), tức chênh lệch tỷ lệ duyệt bằng 0 và tỷ số bốn phần năm đạt 1.00.
+- Theo cơ hội ngang nhau (TPR), mô hình có công bằng không, vì sao: Không, vì trong số ứng viên thật sự đủ điều kiện sau 3 tháng lái thử, 100% Nam được duyệt (TPR = 1.00, 5/5) nhưng chỉ 62.5% Nữ đủ điều kiện được duyệt (TPR = 0.63, 5/8), chênh lệch 0.375 khiến 3 ứng viên nữ đủ điều kiện bị từ chối oan.
