@@ -46,7 +46,7 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
   - [2] chỉ đo một thuộc tính rồi kết luận "không gây tác động bất lợi". Giới tính đạt không có nghĩa là khu vực hay nhóm giao thoa đạt (mục 1 cho thấy v1 qua theo giới nhưng Nam × tỉnh lân cận chỉ 0.45). Câu này còn mâu thuẫn với đoạn [8].
   - [4] lược bỏ nhóm nhỏ mà không ghi nhóm nào, bao nhiêu hồ sơ, tỷ lệ duyệt bao nhiêu. Local Law 144 cho bỏ ô dưới 2% nhưng phải ghi rõ.
   - [5] ngưỡng tinh chỉnh trên chính tập kiểm định rồi đo lại trên tập đó, nên số đẹp vì khớp với dữ liệu, không nói gì về hồ sơ mới.
-  - [7] suy giới tính từ tên bằng mô hình. Local Law 144 cấm dùng dữ liệu suy đoán; Với 31% hồ sơ, 4% đoán sai cũng đủ làm lệch bảng, và không ai biết lệch về phía nào.
+  - [7] suy giới tính từ tên bằng mô hình. Local Law 144 cấm dùng dữ liệu suy đoán. Với 31% hồ sơ, 4% đoán sai cũng đủ làm lệch bảng, và không ai biết lệch về phía nào.
   - [9] không dùng cột nhạy cảm không làm mô hình công bằng: biến đại diện như địa chỉ, trường học vẫn mang thông tin đó. Phải đo trên kết quả.
   - [11] chọn thước đo sau khi đã xem số, chọn cái đẹp nhất. Thước đo phải chọn trước, theo loại quyết định.
   - Các đoạn 1, 3, 6, 8, 10, 12 là cách làm đúng nên nhóm không bắt.

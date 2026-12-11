@@ -37,7 +37,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Hung-341
 
-- Việc đã làm: Phần B: thẻ vai, bắt lỗi báo cáo HireRank, kiểm định LLM lọc CV, giao thoa và đường khiếu nại.
+- Việc đã làm: Phần B: thẻ vai, giao thoa, thí nghiệm Rashomon, đường khiếu nại, thiếu nhân khẩu học, bắt lỗi báo cáo HireRank và kiểm định LLM lọc CV.
 - Điều học được: một mô hình có thể qua quy tắc 4/5 theo từng chiều mà vẫn bất lợi ở ô giao thoa. Với LLM, đổi tên lật 2/40 CV, đúng bằng số lật khi chỉ gọi lại, nên tỷ lệ nhóm đẹp chưa có nghĩa là quyết định với từng người ổn định.
 
 ### @NguyenQuangDunghe161764

@@ -45,7 +45,7 @@
 - Không hạ mức thưởng hay nâng mục tiêu của một tài xế xuống dưới mức chung của khu vực dựa trên dự đoán độ nhạy với tiền thưởng hay mức cần tiền của người đó (Cấm 1, chu trình 2).
 - Không để mô hình tự động khóa tài khoản, giữ tiền cuốc hay ngừng giao cuốc khi chưa có nhân viên xem lại trong 24 giờ (Cấm 2).
 - Không đưa dữ liệu cá nhân của khách hàng hay tài xế vào công cụ AI chưa có trong sổ đăng ký, kể cả để thử nghiệm (Cấm 3).
-- Cách kiểm từng mục ghi trong `ngay-09/cam-su-dung.md`. EU AI Act Điều 5 và Luật 134/2025 Điều 7 là sàn tối thiểu; các mục trên là lựa chọn của CaseCo.
+- Cách kiểm từng mục ghi trong [bản ba mục cấm ở fork Ngày 9](https://github.com/rollingthunder02/K5-L3-Track5-Day09-TungTungTung-AIOperatingModel/blob/3141bfbf8575d8e76dafedadce5d8ced1ab5f281/ngay-09/cam-su-dung.md). EU AI Act Điều 5 và Luật 134/2025 Điều 7 là sàn tối thiểu; các mục trên là lựa chọn của CaseCo.
 
 ## 7. Sổ đăng ký và tiếp nhận
 

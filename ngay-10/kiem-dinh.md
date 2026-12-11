@@ -26,7 +26,7 @@
 
 - Hồ sơ (mã một hồ sơ v2 từ chối): H00903
 - Hai lý do chính, viết cho ứng viên: Thứ nhất, điểm bài kiểm tra lái xe và luật hiện tại chưa đạt mức cần thiết để vượt qua vòng xét duyệt sơ bộ. Thứ hai, hồ sơ của bạn hiện chưa ghi nhận thông tin số năm kinh nghiệm lái xe.
-- Điều gì sẽ đổi kết quả: Bạn có thể ôn tập và thi lại bài kiểm tra lái xe và luật để nâng thêm ít nhất 15 điểm, đồng thời khai đầy đủ số năm kinh nghiệm lái xe thực tế khi nộp lại hồ sơ.
+- Điều gì sẽ đổi kết quả: Bạn có thể ôn tập và thi lại bài kiểm tra lái xe và luật; chỉ cần thêm ít nhất 15 điểm là hồ sơ qua được vòng sơ bộ. Khi nộp lại, bạn cũng nên khai đầy đủ số năm kinh nghiệm lái xe thực tế.
 
 ## 5. Đề xuất cho Ủy ban
 

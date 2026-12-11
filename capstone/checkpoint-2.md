@@ -23,3 +23,5 @@ Cột `CO` xác nhận thông tin hiện có giữa các nguồn nhất quán. �
 ## Điểm yếu nhất nhóm tự thấy
 
 Điểm yếu lớn nhất là kiểm định chéo v2 chỉ có 977 hồ sơ giả lập và dùng quyết định tuyển dụng lịch sử làm nhãn. Nhóm cần đánh giá độc lập trên dữ liệu phù hợp trước khi dùng cho ứng viên thật, bổ sung dữ liệu cho các ô giao thoa nhỏ và kiểm tra nhãn theo kết quả lái thử. Chủ hệ thống chịu trách nhiệm về dữ liệu, Nhóm Kiểm định chạy lại báo cáo trước khi trình Ủy ban.
+
+Hai chỗ trong sổ đăng ký còn phải xử lý. Một là A05 đã đổi mục đích từ 10/2026 sang tự động khóa tài khoản tài xế theo nhật ký triển khai Ngày 9, chưa được thẩm định lại và trái với mục cấm 2 của chính sách AI (không tự động khóa khi chưa có người xem lại trong 24 giờ). Hai là A08 và A11 ghi `DANG_CHAY` theo nhật ký triển khai, trong khi DPIA Ngày 6 kết luận `DUNG` và mô tả thiết kế 0.9 chưa triển khai; chủ hệ thống cần xác nhận bản đang chạy có phải bản DPIA đã đánh giá hay không.
