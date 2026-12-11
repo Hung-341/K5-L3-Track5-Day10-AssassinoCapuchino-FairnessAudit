@@ -42,5 +42,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @NguyenQuangDunghe161764
 
-- Việc đã làm: Đối chiếu tài liệu Ngày 6 và Ngày 9, cập nhật sổ đăng ký, chuyển chính sách AI và đánh giá tác động SafeScore sang bộ hồ sơ Checkpoint 2, dẫn nguồn DPIA và chạy tự kiểm hồ sơ.
-- Điều học được:
+- Việc đã làm: Tổng hợp DPIA, sổ đăng ký, chính sách và đánh giá tác động vào hồ sơ Checkpoint 2. Đối chiếu Model Card với kết quả DriverFast v2, hoàn thiện hai mục Charter và chạy tự kiểm.
+- Điều học được: Tỷ số tỷ lệ duyệt có thể qua ngưỡng ở từng chiều trong khi một nhóm giao thoa vẫn có kết quả thấp. Cần đọc cùng cỡ nhóm và khoảng tin cậy trước khi kết luận.

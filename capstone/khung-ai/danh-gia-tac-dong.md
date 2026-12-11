@@ -50,3 +50,9 @@
 - Rủi ro còn lại sau biện pháp: tác hại né phanh vẫn ở mức nghiêm trọng 3 và không đảo ngược được. Cần theo dõi số vụ va chạm. Mức chênh lệch giữa các khu vực cần kiểm định riêng cho SafeScore.
 - Đề xuất: CHAP_NHAN_CO_DIEU_KIEN
 - Điều kiện hoặc lý do: Đề xuất áp dụng cho phương án sửa đổi trình lại. Thiết kế 0.9 đang dừng theo DPIA. (1) Phương án tại Việt Nam chỉ đề xuất xét thưởng sau khi xác nhận căn cứ xử lý và đáp ứng các điều kiện DPIA. Phần giảm cuốc tự động theo điểm phải tắt trước 2027-03 theo kế hoạch Ngày 9. (2) Nhóm Kiểm định ký báo cáo độc lập trước 2027-06, gồm kiểm định công bằng theo khu vực và ca làm. (3) Phương án Ba Lan cần đủ bằng chứng cấp 3, ý kiến của Pháp chế và phê duyệt của Ủy ban Quản trị AI trước khi triển khai. Giám đốc Vận hành tài xế ký đề xuất, DPO ký phần dữ liệu và Trưởng phòng Rủi ro AI ký phần thách thức.
+
+## Đối chiếu tác động của DriverFast (A10) ở Ngày 10
+
+- Chủ hệ thống là Trưởng phòng Tuyển dụng tài xế. Mã phân loại trong hồ sơ mô phỏng là `CAO` (EU), `THAP` (Việt Nam) và `CAP_3` (nội bộ). [Danh mục AI](danh-muc-ai.csv) · [Bảng xếp loại](xep-loai-rui-ro.csv) · [Sổ đăng ký](so-dang-ky-ai.csv)
+- Tác hại ưu tiên là ứng viên bị loại oan ở vòng sơ bộ và mất cơ hội việc làm. Nhóm chọn tỷ số tỷ lệ duyệt (DI) với ngưỡng `0.80`. Ở v2, DI là `0.91` theo giới, `0.95` theo nhóm tuổi và `0.99` theo khu vực. Chênh TPR theo tuổi là `0.16`, với nhóm từ 50 tuổi có 40 hồ sơ. [Kiểm định DriverFast](../../ngay-10/kiem-dinh.md) · [Kết quả v2](../../ket-qua/v2-cong-bang.md)
+- Điều kiện trong kiểm định là nhân viên tuyển dụng quyết định cuối, ứng viên có kênh xin xem xét lại trong 5 ngày làm việc và nhóm kiểm định rà soát công bằng theo quý. DPIA Ngày 6 đánh giá FaceCheck và SafeScore. Phạm vi dữ liệu hồ sơ tuyển dụng và cách dùng kết quả DriverFast cần được xác nhận riêng. [Điều kiện kiểm định](../../ngay-10/kiem-dinh.md#5-đề-xuất-cho-ủy-ban) · [DPIA Ngày 6](../../ngay-06/dpia.md)

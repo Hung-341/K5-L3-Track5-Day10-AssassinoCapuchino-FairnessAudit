@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm AssassinoCapuchino
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–9 từ fork Ngày 9. Ngày 10 điền mục "Công bằng và minh bạch của mô hình". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -93,25 +93,17 @@
 
 ## Bộ máy quản trị AI
 
-Điền ở Ngày 9.
-
-> Thay dòng "Điền ở Ngày 9." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ủy ban Quản trị AI: ai chủ trì, thành viên, nhịp họp, và cách nối với Hội đồng quản trị dữ liệu (Ngày 2): <...>
-> - Ba tuyến cho AI: ai ở tuyến 1, 2, 3, và người kiểm định báo cáo cho ai: <link ngay-09/ba-tuyen.csv>
-> - Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: <link capstone/khung-ai/chinh-sach-ai.md>
-> - Sổ đăng ký AI: số hệ thống theo từng cấp nội bộ, ai giữ sổ, nhịp cập nhật: <link capstone/khung-ai/so-dang-ky-ai.csv>
-> - Quy trình tiếp nhận: cấp nào ai phê duyệt, cần bằng chứng gì: <...>
-> - Hệ thống sẽ làm đánh giá tác động trước Checkpoint 2, và phần nào dùng lại từ DPIA Ngày 6: <link capstone/khung-ai/danh-gia-tac-dong.md>
+- Giám đốc Rủi ro chủ trì Ủy ban Quản trị AI cùng Giám đốc Pháp chế, DPO, Giám đốc Công nghệ và giám đốc nghiệp vụ có hệ thống cấp 3. Đề xuất họp hằng tháng và họp bổ sung khi có hồ sơ cấp 3 cần quyết định. Ủy ban dùng chung danh mục và chủ sở hữu với Hội đồng quản trị dữ liệu.
+- Tuyến 1 gồm chủ hệ thống nghiệp vụ và nhóm xây mô hình. Tuyến 2 gồm Phòng Rủi ro AI, DPO và Nhóm Kiểm định mô hình. Nhóm Kiểm định báo cáo Giám đốc Rủi ro. Tuyến 3 là Kiểm toán nội bộ, báo cáo Ủy ban Kiểm toán thuộc HĐQT. [Bảng ba tuyến Ngày 9](https://github.com/rollingthunder02/K5-L3-Track5-Day09-TungTungTung-AIOperatingModel/blob/3141bfbf8575d8e76dafedadce5d8ced1ab5f281/ngay-09/ba-tuyen.csv)
+- Cấm cá nhân hóa thưởng theo mức cần tiền của tài xế, tự động khóa tài khoản hoặc giữ tiền cuốc khi thiếu người xem lại, và đưa dữ liệu cá nhân vào công cụ AI chưa đăng ký. [Chính sách AI](../khung-ai/chinh-sach-ai.md)
+- Sổ hiện có 3 hệ thống cấp 2 và 4 hệ thống cấp 3. Phòng Rủi ro AI giữ sổ và cập nhật trong 5 ngày làm việc sau quyết định tiếp nhận hoặc phê duyệt. [Sổ đăng ký](../khung-ai/so-dang-ky-ai.csv)
+- Chủ hệ thống duyệt cấp 1 với phiếu tiếp nhận và tự đánh giá. Trưởng phòng Rủi ro AI duyệt cấp 2, có DPO và DPIA nếu xử lý dữ liệu cá nhân. Ủy ban duyệt cấp 3 sau báo cáo kiểm định độc lập và hồ sơ tác động, dữ liệu, model card, giám sát và ý kiến Pháp chế. DPO tham gia khi có dữ liệu cá nhân. [Quy tắc tiếp nhận](../../du-lieu/quy-tac-phan-cap.md)
+- SafeScore là hệ thống được đánh giá tác động. Hồ sơ dùng lại các luồng xử lý, giới hạn giữ GPS và điều kiện trình lại trong DPIA Ngày 6, sau đó đánh giá riêng hậu quả sai điểm đối với tài xế. [Đánh giá tác động](../khung-ai/danh-gia-tac-dong.md) · [DPIA Ngày 6](../../ngay-06/dpia.md)
 
 ## Công bằng và minh bạch của mô hình
 
-Điền ở Ngày 10.
-
-> Thay dòng "Điền ở Ngày 10." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Chỉ số công bằng chính và ngưỡng cho hệ thống ra quyết định về người (tuyển dụng, thưởng, khóa tài khoản), và vì sao: <...>
-> - Thuộc tính được đo công bằng, và dữ liệu để đo được giữ ở đâu, ai được xem: <...>
-> - Ai chạy kiểm định công bằng, bao lâu một lần, kết quả gửi cho ai: <link ngay-10/kiem-dinh.md>
-> - Thư từ chối và kênh khiếu nại: ai viết, ai trả lời, trong bao lâu: <...>
-> - Model card: ai sở hữu, cập nhật khi nào: <link capstone/khung-ai/model-card.md>
+- Chính sách CaseCo áp dụng tỷ số tỷ lệ kết quả với ngưỡng `0.80` cho hệ thống ra quyết định về người. Với DriverFast, nhóm dùng tỷ số tỷ lệ duyệt (DI) vì nhãn tuyển dụng lịch sử có thể mang thiên lệch. Đồng thời rà chênh TPR, PPV và kết quả giao thoa. [Kiểm định công bằng](../../ngay-10/kiem-dinh.md) · [Chính sách AI](../khung-ai/chinh-sach-ai.md)
+- DriverFast kiểm định theo giới tính, nhóm tuổi và khu vực. Đề xuất giữ các thuộc tính này trong bảng kiểm định tách khỏi đầu vào chấm điểm. Nhóm Kiểm định được cấp quyền theo nhiệm vụ, DPO rà mục đích và quyền truy cập.
+- Nhóm Kiểm định mô hình thực hiện kiểm định trước phát hành, khi có thay đổi lớn và theo quý. Kết quả gửi Trưởng phòng Tuyển dụng tài xế, Giám đốc Rủi ro và Ủy ban Quản trị AI.
+- Nhân viên tuyển dụng viết thông báo từ chối bằng lời thường và ghi cách yêu cầu xem xét lại. Bộ phận Tuyển dụng tiếp nhận, giao người có quyền xem xét và phản hồi trong 5 ngày làm việc. Nhân viên tuyển dụng quyết định cuối cùng.
+- Trưởng phòng Tuyển dụng tài xế sở hữu model card. Nhóm phát triển cập nhật trước khi đổi phiên bản, dữ liệu, mục đích sử dụng hoặc ngưỡng. Nhóm Kiểm định cập nhật kết quả sau mỗi đợt rà. [Model Card](../khung-ai/model-card.md)
